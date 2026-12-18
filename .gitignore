@@ -8,3 +8,4 @@ __pycache__/
 *.orig.jpg
 *-report.json
 *-report.*.json
+.vercel
